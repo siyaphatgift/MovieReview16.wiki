@@ -9,11 +9,10 @@ Natthanon Puntanee - Weekly Report and Weekly Backlog Report
 Siyaphat  Phyonrak - Class Diagram and Weekly Backlog Report 
 
 Surat  Phonpermpoonsawat - Use Case Diagram
- 
+***************************************************************
 
 
-
-In this week we have completed Class Diagram
+In this week we have completed **Class Diagram**
 
 
 ********Class Diagram********
