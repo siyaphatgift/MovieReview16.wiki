@@ -7,3 +7,5 @@
 ### Use Case Diagram
 
 ### State Machine Diagram
+
+### Activity Diagram
