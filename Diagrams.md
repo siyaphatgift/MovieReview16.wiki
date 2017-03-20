@@ -1,6 +1,6 @@
 ### Class Diagram
 
-![](http://i65.tinypic.com/219ri3l.png)
+![](http://i66.tinypic.com/n3arfr.png)
 
 ### Sequence Diagram
 
