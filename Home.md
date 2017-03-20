@@ -1,4 +1,4 @@
-# Welcome to our project homepage of group MovieReview16. 
+# Welcome to our project homepage of group 16 : Movie Review Sentiment Analysis 
 
 ## CSC319 OO Software Development
 
