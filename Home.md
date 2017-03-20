@@ -2,7 +2,7 @@
 
 ## CSC319 OO Software Development
 ***
-********************Project********************: Movie Review Sentiment Analysis
+### ********************Project********************: Movie Review Sentiment Analysis
 
 ********************Team member********************
 
