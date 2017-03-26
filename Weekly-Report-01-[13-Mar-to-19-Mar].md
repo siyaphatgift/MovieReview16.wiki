@@ -8,7 +8,6 @@ We are planning to create class diagram which can be identify use-case diagram b
 **Natthanon Puntanee **
 - Created the Sequence Diagram 
 - Weekly Report
-- Weekly Backlog Report
 *************************************************************** 
 **Siyaphat  Phyonrak **
 - Created the Class Diagram
