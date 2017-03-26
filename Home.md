@@ -3,6 +3,7 @@
 ## CSC319 OO Software Development
 
 ### Project : Movie Review Sentiment Analysis
+**Git Wiki for CSC319 of CS course in SIT, KMUTT for 2016.**
 
 ********************Team member********************
 
