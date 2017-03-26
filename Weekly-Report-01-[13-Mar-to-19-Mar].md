@@ -13,8 +13,3 @@ Surat  Phonpermpoonsawat - Use Case Diagram
 ***************************************************************
 
 
-In this week we have completed **Class Diagram**
-
-
-********Class Diagram********
-![](http://i66.tinypic.com/n3arfr.png)
