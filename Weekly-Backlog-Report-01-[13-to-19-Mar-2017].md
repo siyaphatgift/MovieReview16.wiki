@@ -2,10 +2,11 @@ Weekly Backlog Report (1st week)
 **Burn down Chart**
 *************************************
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Backlog Card  | Date          | Action        | By            |
+| ------------- | ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+
 
 
 
