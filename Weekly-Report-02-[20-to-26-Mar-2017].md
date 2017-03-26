@@ -5,13 +5,16 @@ We also initialized some codes of project.
 
 *************************************************************** 
 ### Natthanon Puntanee
-
+- Continue create Sequence Diagram to complete
 *************************************************************** 
 ### Siyaphat  Phyonrak 
 - Weekly Report and Weekly Backlog Report 
-- Draw the burndown chart
+- Completed Acitivity Diagram
+- Draw the burndown chart  
+- Do the API Documents in Git Wiki.
 ***************************************************************
 ### Surat  Phonpermpoonsawat
+- Continue create Use Case Diagram to complete
 
 
 
