@@ -12,8 +12,7 @@ We are planning to create class diagram which can be identify use-case diagram b
 **Siyaphat  Phyonrak **
 - Created the Class Diagram
 - Created the Activity Diagram
-- Weekly Report 
-- Weekly Backlog Report 
+- Weekly Report and Weekly Backlog Report 
 - Draw the burndown chart
 ***************************************************************
 **Surat  Phonpermpoonsawat **
