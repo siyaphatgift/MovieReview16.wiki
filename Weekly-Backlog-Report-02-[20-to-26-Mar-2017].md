@@ -1,6 +1,6 @@
 # Weekly Backlog Report
 ### Burn down Chart
-
+![](http://i66.tinypic.com/fut6hw.png)
 |Day | Sprint  | Date         | Add |Done/Archived  | Remain  |           
 | ---| --------| -------------| ----|  -----------  |-------  |
 |  1 | 1       | 20 Mar 2017  | 0   |     0         |    0    |
