@@ -4,17 +4,17 @@ The first stage of the project was to investigate the topic,identify all tasks r
 The group worked together to produce an implementation plan.
 
 *************************************************************** 
-## Natthanon Puntanee
+### Natthanon Puntanee
 - Created the Sequence Diagram 
 - Weekly Report
 *************************************************************** 
-Siyaphat  Phyonrak 
+### Siyaphat  Phyonrak 
 - Created the Class Diagram
 - Created the Activity Diagram
 - Weekly Report and Weekly Backlog Report 
 - Draw the burndown chart
 ***************************************************************
-Surat  Phonpermpoonsawat
+### Surat  Phonpermpoonsawat
 - Created the Use Case Diagram
 
 
