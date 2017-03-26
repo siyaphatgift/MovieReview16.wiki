@@ -18,6 +18,7 @@
 | Design Class Diagram     | 19 Mar 2017   | Moved to Doing      | Siyaphat Phyonrak   |
 | Design Activity Diagram  | 19 Mar 2017   | Moved to Doing      | Siyaphat Phyonrak   |
 | Design Class Diagram     | 19 Mar 2017   | Moved to Done       | Siyaphat Phyonrak   |
+| Design Sequence Diagram  | 19 Mar 2017   | Moved to Done       | Natthanon Puntanee  |
 
 
 
