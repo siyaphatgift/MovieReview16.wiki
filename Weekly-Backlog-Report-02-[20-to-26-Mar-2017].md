@@ -1,7 +1,12 @@
 # Weekly Backlog Report
 ### Burn down Chart
 
-
+|Day | Sprint  | Date         | Add |Done/Archived  | Remain  |           
+| ---| --------| -------------| ----|  -----------  |-------  |
+|  1 | 1       | 20 Mar 2017  | 1   |     4         |    5    |
+|  2 | 1       | 25 Mar 2017  | 1   |     1         |    5    |
+ 
+ 
 
 
 
