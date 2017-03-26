@@ -1,7 +1,6 @@
 ## **Weekly Report**
-The project began on the 14 of March and the topic of our project was Movie Review Sentiment Analysis, was announced on Mar 7, 2017.Sentiment Analysis is a Big Data problem which seeks to determine the general attitude of a writer given some text they have written.
-The first stage of the project was to investigate the topic,identify all tasks required to enable completion and , analyze the problem statement. After that,we describe the design solution using UML models. 
-The group worked together to produce an implementation plan.
+The topic of our project was Movie Review Sentiment Analysis,Sentiment Analysis is a Big Data problem which seeks to determine the general attitude of a writer given some text they have written.
+This week, we did the meeting to investigate the topic,identify all tasks required to enable completion and analyze the project statement together to make all of us not misunderstanding the project. We designed the project as well as all diagrams in this week. We also initialized some codes of project.The group worked together to produce an implementation plan.
 
 *************************************************************** 
 ### Natthanon Puntanee
