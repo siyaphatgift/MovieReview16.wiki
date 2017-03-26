@@ -1,6 +1,8 @@
 # Weekly Backlog Report
 ### Burn down Chart
 
+![](http://i64.tinypic.com/2i0u35e.png)
+
 
 |Day | Sprint  | Date         | Add |Done/Archived  | Remain  |           
 | ---| --------| -------------| ----|  -----------  |-------  |
