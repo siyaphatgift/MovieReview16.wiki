@@ -2,6 +2,11 @@
 ### Burn down Chart
 
 
+|Day | Sprint  | Date         | Add |Done/Archived  | Remain  |           
+| ---| --------| -------------| ----|  -----------  |-------  |
+|  1 | 1       | 19 Mar 2017  | 7   |     2         |    5    |
+ 
+
 
 
 
