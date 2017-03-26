@@ -6,9 +6,9 @@ We are planning to create class diagram which can be identify use-case diagram b
 
 ## **Weekly Task**
 Natthanon Puntanee - Sequence Diagram ,Weekly Report and Weekly Backlog Report
- 
+*************************************************************** 
 Siyaphat  Phyonrak - Class Diagram, Activity Diagram ,Weekly Report and Weekly Backlog Report 
-
+***************************************************************
 Surat  Phonpermpoonsawat - Use Case Diagram
 ***************************************************************
 
