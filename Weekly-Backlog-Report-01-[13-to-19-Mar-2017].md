@@ -1,5 +1,5 @@
 # Weekly Backlog Report
-### Burn down Chart
+### Burn down Chart รูปมันผิดนะอย่าเพิ่งไปดู
 
 ![](http://i64.tinypic.com/2i0u35e.png)
 
