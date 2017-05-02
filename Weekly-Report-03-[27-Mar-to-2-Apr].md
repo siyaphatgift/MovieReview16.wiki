@@ -9,5 +9,7 @@ with CSC105 student what we have to do and implementation methods.
 *************************************************************** 
 ### Surat  Phonpermpoonsawat
 - Investigate existed program.
-
+*************************************************************** 
+### CSC105
+- implementing WordEntry Class.
 
