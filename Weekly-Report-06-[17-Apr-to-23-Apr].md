@@ -12,4 +12,4 @@ This week, project 2 [SCHEDULER] was assigned.
 ***************************************************************
 ### CSC105
 - implementing WordEntry Class.
-
+- Edited WordEntry and create a HashTable class
