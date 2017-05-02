@@ -1,3 +1,3 @@
 ### CSC105
-- Edited WordEntry and create a HashTable class
+- continue Edited WordEntry and create a HashTable class
 - Add and Update main class 
