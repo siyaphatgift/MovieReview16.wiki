@@ -9,3 +9,7 @@ This week, project 2 [SCHEDULER] was assigned.
 ***************************************************************
 ### Surat  Phonpermpoonsawat
 - Do task#5 and #6 (extra credit, do if possible) 
+***************************************************************
+### CSC105
+- implementing WordEntry Class.
+
